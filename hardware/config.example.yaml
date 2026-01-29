@@ -1,0 +1,6 @@
+# Copy to config.yaml. USB Button (Ultimarc) for "spirit wants to talk" LED and press-to-speak.
+usb_button:
+  # Linux evdev: path to device, e.g. /dev/input/event0 (leave null to auto-detect by name)
+  device_path: null
+  # Set true to use stub (no hardware; LED no-op, button simulated via stdin)
+  use_stub: false

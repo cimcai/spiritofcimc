@@ -1,0 +1,5 @@
+# Optional: for Ultimarc USB Button
+# Linux (button + LED): evdev
+# evdev>=1.6.0
+# Cross-platform (if supported): ultimarc
+# ultimarc

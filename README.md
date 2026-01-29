@@ -14,6 +14,7 @@ CIMC Spirit House: AI spirits that perceive the house via audio transcripts, run
 | [moltbot-plugins/](moltbot-plugins/) | Transcript channel plugin |
 | [moltbot-skills/](moltbot-skills/) | TTS, World Model, Light, Move |
 | [spirits/](spirits/) | Per-spirit YAML and HEARTBEAT.md |
+| [hardware/](hardware/) | Ultimarc USB Button: LED when spirit wants to talk, press to play TTS |
 
 ## Specs
 
