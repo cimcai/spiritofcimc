@@ -1,0 +1,21 @@
+# Floor plan: rooms, mics, speakers. Used by perception pipeline and Moltbot channel/skills.
+rooms:
+  main_room:
+    name: Main Meeting Room
+    coordinates: { x: 0, y: 0, width: 10, height: 8 }
+    connections: [hallway, kitchen]
+    mic_id: mic_001
+    speaker_id: speaker_001
+  kitchen:
+    name: Kitchen
+    coordinates: { x: 10, y: 0, width: 6, height: 8 }
+    connections: [main_room, hallway]
+    mic_id: mic_002
+    speaker_id: speaker_002
+  hallway:
+    name: Hallway
+    coordinates: { x: 5, y: 8, width: 6, height: 4 }
+    connections: [main_room, kitchen, entrance]
+    mic_id: null
+    speaker_id: null
+walls: []  # Optional: wall segments for sound/pathfinding

@@ -1,0 +1,7 @@
+# Copy to config.yaml and set paths / device IDs
+worldmodel_db: ../worldmodel/worldmodel.db  # or absolute path
+room: main_room
+sample_rate: 16000
+chunk_seconds: 30
+# Optional: device index from python -c "import sounddevice; print(sounddevice.query_devices())"
+# device: null
